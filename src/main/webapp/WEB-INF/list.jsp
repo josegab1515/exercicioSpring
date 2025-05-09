@@ -11,7 +11,6 @@
         <h1 style="color: rgb(0, 71, 121);">Gêneros De Filmes</h1>
         <ol>
             <c:forEach var="item" items="${generos}">
-                <li>
                     ${item.nome}
                     <a href="/generos/update?id=${item.id}" style="color: green;">Atualizar</a>
                     <a href="/generos/delete?id=${item.id}" style="color: rgb(255, 0, 0);">Deletar</a>

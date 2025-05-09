@@ -8,5 +8,6 @@
         ".gitignore": true,
         ".gitpod.yml": true,
         "build": true,
-    }
+    },
+    "liveServer.settings.port": 5501
 }

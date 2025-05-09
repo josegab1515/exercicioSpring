@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 import application.model.Genero;
 import application.repository.GeneroRepository;
 
-@Controller
+@Controller 
 @RequestMapping(value = { "/generos", "/" })
 public class GeneroController {
     @Autowired
